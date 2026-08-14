@@ -129,7 +129,7 @@ export class QueryStudentDto {
   offset?: number = 0;
 
   @ApiPropertyOptional({
-    example: 10,
+    example: 50,
     description: "Số bản ghi tối đa trả về (mặc định 50)",
     default: 50,
   })
